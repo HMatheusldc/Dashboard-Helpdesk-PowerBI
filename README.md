@@ -1,6 +1,6 @@
 # Painel de Chamados — Análise Operacional de Helpdesk (Power BI)
 
-Dashboard analítico desenvolvido no **Power BI Desktop** para acompanhamento operacional de chamados de suporte técnico de TI, cobrindo volume de atendimentos, status (`Aberto` e `Fechado`), cumprimento de SLA, distribuição por unidade, categoria, prioridade e desempenho da equipa técnica.
+Dashboard analítico desenvolvido no Power BI Desktop com dados simulados/fictícios para fins de estudo e portfólio, focado no acompanhamento operacional de chamados de suporte técnico de TI — cobrindo volume de atendimentos, status (Aberto e Fechado), cumprimento de SLA, distribuição por unidade, categoria, prioridade e desempenho da equipa técnica.
 
 ![Painel de Chamados](docs/painel-chamados.png)
 
