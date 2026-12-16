@@ -1,37 +1,52 @@
 # Painel de Chamados — Análise Operacional de Helpdesk (Power BI)
 
-Dashboard analítico desenvolvido no **Power BI Desktop** para acompanhamento operacional de chamados de suporte técnico de TI, cobrindo volume de atendimentos, status (`Aberto` e `Fechado`), cumprimento de SLA, distribuição por unidade, categoria, prioridade e desempenho da equipa técnica.
+Dashboard desenvolvido no Power BI Desktop para acompanhar chamados de suporte técnico de TI: volume de atendimentos, status, cumprimento de SLA, distribuição por unidade, categoria e prioridade, e desempenho da equipe técnica.
+
+> Os dados são simulados, criados para fins de estudo e portfólio.
 
 ![Painel de Chamados](docs/painel-chamados.png)
 
-## Visão Geral do Dashboard
+## Visão geral
 
-O relatório foi organizado numa estrutura em grade de quatro faixas para facilitar a leitura executiva e operacional:
+O relatório é organizado em quatro faixas, para facilitar a leitura:
 
-* **Cabeçalho e Filtros:** título do painel à esquerda acompanhado por filtros suspensos no topo para **Status**, **Unidade**, **Prioridade** e **Categoria**.
-* **Indicadores Principais (KPIs):** cinco cartões alinhados horizontalmente logo abaixo dos filtros exibindo **Total de Chamados** (`2,0 Mil`), **Chamados Abertos** (`260`), **Chamados Fechados** (`2 Mil`), **% Chamados Abertos** (`13,0%`) e **Chamados Dentro do SLA** (`1,23 Mil`).
-* **Evolução Temporal e Unidades:** gráfico de área para acompanhar a evolução de chamados abertos e fechados ao longo do tempo e gráfico de rosca com a distribuição por unidade (**Cuiabá**, **Várzea Grande** e **Rondonópolis**).
-* **Categoria, Prioridade e Técnicos:** gráfico de barras empilhadas por categoria (**Active Directory**, **Software**, **Hardware** e **Rede**) e prioridade, combinado com a visualização de desempenho por técnico (**Camila Rocha**, **Lucas Almeida**, **Mariana Souza** e **Rafael Costa**).
+* **Cabeçalho e filtros:** título e filtros de Status, Unidade, Prioridade e Categoria.
+* **Indicadores principais:** Total de Chamados (2.000), Chamados Abertos (260), Chamados Fechados (1.740), % Chamados Abertos (13,0%) e % Dentro do SLA (70,5%).
+* **Evolução e unidades:** gráfico de área com chamados abertos e fechados por mês (pelo mês de abertura) e gráfico de pizza por unidade (Cuiabá, Várzea Grande e Rondonópolis).
+* **Categorias e técnicos:** barras empilhadas por categoria e prioridade, e desempenho por técnico (chamados fechados, abertos e cumprimento de SLA).
 
-## Principais Métricas e Análises
+## O que descobri
 
-* **Volume e Resolução:** monitorização do total de chamados registados frente ao volume encerrado e em aberto.
-* **Nível de Serviço (SLA):** acompanhamento do volume de atendimentos atendidos dentro do SLA.
-* **Gargalos Operacionais:** cruzamento entre categorias técnicas, níveis de prioridade e unidades para identificar onde se concentram os maiores volumes e alertas.
-* **Desempenho por Técnico:** comparação direta entre chamados fechados, chamados abertos e percentual de cumprimento de SLA por profissional.
+* **70,5%** dos chamados fechados foram resolvidos dentro do SLA (1.227 de 1.740).
+* Chamados **críticos** têm o menor cumprimento de SLA (**67%**), contra **75%** dos de prioridade alta.
+* **Active Directory** é a categoria com mais chamados (548).
+* **Cuiabá** concentra **41%** do volume.
+* O volume mensal se manteve estável, em torno de 200 chamados.
 
-## Ferramentas e Tecnologias
+## Tratamento dos dados
 
-* **Power BI Desktop** (modelagem de dados, medidas DAX, formatação visual e interatividade)
-* **Git e GitHub** (versionamento e documentação do portfólio)
+A base inclui, de propósito, categorias com espaços extras, que foram removidos no Power Query.
 
-## Estrutura do Repositório
+## Ferramentas e tecnologias
+
+* **Power BI Desktop:** Power Query, modelagem de dados, medidas DAX e visualização
+* **Python (pandas):** geração da base de dados simulada
+* **Git e GitHub:** versionamento e documentação
+
+## Estrutura do repositório
 
 ```text
+├── data/                  # arquivos CSV (chamados, técnicos e setores)
 ├── docs/
 │   └── painel-chamados.png
+├── scripts/
+│   └── gerar_base_helpdesk.py
 ├── dashboard-helpdesk.pbix
 └── README.md
-Autor
-Hélio Matheus Lemes da Cunha — Estudante de Engenharia de Software (UNIVAG), com foco em Suporte Técnico (Help Desk / Service Desk), Infraestrutura de TI, Redes, Cibersegurança e Análise de Dados.
-GitHub: github.com/HMatheusldc
+```
+
+## Autor
+
+**Hélio Matheus Lemes da Cunha** — Estudante de Engenharia de Software (UNIVAG), com foco em Suporte Técnico (Help Desk / Service Desk), Infraestrutura de TI, Redes, Cibersegurança e Análise de Dados.
+
+GitHub: [github.com/HMatheusldc](https://github.com/HMatheusldc)
