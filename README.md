@@ -55,7 +55,7 @@ A base inclui, de propósito, categorias com espaços extras, que foram removido
 
 **Hélio Matheus Lemes da Cunha** — Estudante de Engenharia de Software (UNIVAG), com foco em Suporte Técnico (Help Desk / Service Desk), Infraestrutura de TI, Redes, Cibersegurança e Análise de Dados.
 
-GitHub: [github.com/HMatheusldc](https://github.com/HMatheusldc)GitHub: [github.com/HMatheusldc](https://github.com/HMatheusldc)
+GitHub: [github.com/HMatheusldc](https://github.com/HMatheusldc)
 =======
 ├── data/
 ├── docs/
