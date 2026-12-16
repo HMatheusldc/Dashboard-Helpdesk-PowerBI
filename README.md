@@ -1,8 +1,12 @@
 # Painel de Chamados — Análise Operacional de Helpdesk (Power BI)
 
+<<<<<<< HEAD
 Dashboard desenvolvido no Power BI Desktop para acompanhar chamados de suporte técnico de TI: volume de atendimentos, status, cumprimento de SLA, distribuição por unidade, categoria e prioridade, e desempenho da equipe técnica.
 
 > Os dados são simulados, criados para fins de estudo e portfólio.
+=======
+Dashboard analítico desenvolvido no Power BI Desktop com dados simulados/fictícios para fins de estudo e portfólio, focado no acompanhamento operacional de chamados de suporte técnico de TI — cobrindo volume de atendimentos, status (Aberto e Fechado), cumprimento de SLA, distribuição por unidade, categoria, prioridade e desempenho da equipa técnica.
+>>>>>>> beae1c09d4ce8af21d60e95dea755d949427e598
 
 ![Painel de Chamados](docs/painel-chamados.png)
 
@@ -35,7 +39,9 @@ A base inclui, de propósito, categorias com espaços extras, que foram removido
 
 ## Estrutura do repositório
 
+
 ```text
+<<<<<<< HEAD
 ├── data/                  # arquivos CSV (chamados, técnicos e setores)
 ├── docs/
 │   └── painel-chamados.png
@@ -49,4 +55,16 @@ A base inclui, de propósito, categorias com espaços extras, que foram removido
 
 **Hélio Matheus Lemes da Cunha** — Estudante de Engenharia de Software (UNIVAG), com foco em Suporte Técnico (Help Desk / Service Desk), Infraestrutura de TI, Redes, Cibersegurança e Análise de Dados.
 
-GitHub: [github.com/HMatheusldc](https://github.com/HMatheusldc)
+GitHub: [github.com/HMatheusldc](https://github.com/HMatheusldc)GitHub: [github.com/HMatheusldc](https://github.com/HMatheusldc)
+=======
+├── data/
+├── docs/
+│   └── painel-chamados.png
+├── scripts/
+├── dashboard-helpdesk.pbix
+└── README.md
+```
+Autor
+Hélio Matheus Lemes da Cunha — Estudante de Engenharia de Software (UNIVAG), com foco em Suporte Técnico (Help Desk / Service Desk), Infraestrutura de TI, Redes, Cibersegurança e Análise de Dados.
+GitHub: github.com/HMatheusldc
+>>>>>>> beae1c09d4ce8af21d60e95dea755d949427e598
