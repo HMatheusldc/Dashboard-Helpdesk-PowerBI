@@ -27,11 +27,15 @@ O relatório foi organizado numa estrutura em grade de quatro faixas para facili
 
 ## Estrutura do Repositório
 
+
 ```text
+├── data/
 ├── docs/
 │   └── painel-chamados.png
+├── scripts/
 ├── dashboard-helpdesk.pbix
 └── README.md
+```
 Autor
 Hélio Matheus Lemes da Cunha — Estudante de Engenharia de Software (UNIVAG), com foco em Suporte Técnico (Help Desk / Service Desk), Infraestrutura de TI, Redes, Cibersegurança e Análise de Dados.
 GitHub: github.com/HMatheusldc
